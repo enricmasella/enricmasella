@@ -29,8 +29,8 @@ Soy Enric, de Girona, y en internet me llamo NK. Estudio Desarrollo de Aplicacio
 
 | Proyecto | Qué es | Hecho con | Estado |
 |---|---|---|---|
-| **[Protecsol Karting Cup](https://protecsolkartingcup.com)** | Web de un campeonato de karting, con inscripciones y clasificaciones en directo. | PHP, React, TypeScript | Publicado |
-| **[NK_Chess](https://nkchess-tool.vercel.app)** | Plataforma de ajedrez con 73 cursos y 1.262 ejercicios que se corrigen solos. [Código](https://github.com/enricmasella/NK_Chess). | React, TypeScript, Vite, Stockfish | Publicado |
+| **[Protecsol Karting Cup](https://protecsolkartingcup.com)** | Web de un campeonato de karting, con inscripciones y clasificaciones. | PHP, React, TypeScript | Publicado |
+| **[NK_Chess](https://nkchess-tool.vercel.app)** | Plataforma de ajedrez con 73 cursos y 1.913 ejercicios que se corrigen solos. [Código](https://github.com/enricmasella/NK_Chess). | React, TypeScript, Vite, Stockfish | Publicado |
 | **[SnapRoulette](https://github.com/enricmasella/SnapRoulette)** | Juego multijugador en tiempo real, con salas privadas y reconexión automática. | React, Node.js, Socket.IO, Docker | En desarrollo |
 | **[NKo](https://github.com/enricmasella/NKo)** | Mascota virtual de escritorio, con modo de estudio y combates por turnos. | React, TypeScript, three.js, Electron | En desarrollo |
 | **uni** | Herramientas gratuitas para calcular notas y acceso a la universidad (PAU). | Next.js, PostgreSQL | En desarrollo |
